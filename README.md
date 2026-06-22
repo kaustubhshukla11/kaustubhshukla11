@@ -27,7 +27,7 @@ I enjoy solving real-world problems through continuous learning, and hands-on pr
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,mysql" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,mysql,linux" />
 
 </p>
 
